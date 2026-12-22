@@ -1,0 +1,13 @@
+{
+  "name": "strata-learning-platform",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A monochrome, applied programming academy built with native web APIs, Cloudflare Workers, and Supabase.",
+  "scripts": {
+    "dev": "npx wrangler dev",
+    "deploy": "npx wrangler deploy",
+    "test": "node --test",
+    "check": "node --check worker/index.js && node --check public/js/app.js && node --check public/js/monochrome-wave.js && node --check public/js/curriculum.js"
+  }
+}

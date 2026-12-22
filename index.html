@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050505">
+  <meta name="description" content="Strata is an applied programming academy built around clear mental models, readable code, and step-by-step verification.">
+  <title>Strata — Learn to think in code</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <section class="mw" data-mw id="home" aria-labelledby="hero-title">
+    <canvas class="mw__canvas" aria-hidden="true"></canvas>
+    <div class="mw__fallback" aria-hidden="true"></div>
+    <div class="mw__veil" aria-hidden="true"></div>
+
+    <header class="mw__topbar">
+      <a class="brand" href="#home" aria-label="Strata home">
+        <svg class="brand__mark" viewBox="0 0 26 26" aria-hidden="true">
+          <path fill="currentColor" d="M8 1.2h10c2.2 0 3.5 1.2 3.5 2.8v.5c0 1-.7 1.5-2 1.5h-13c-1.3 0-2-.5-2-1.5V4c0-1.6 1.3-2.8 3.5-2.8ZM5.5 8h15c2.3 0 3.5 1 3.5 2.8v.7c0 1-.7 1.5-2 1.5H4c-1.3 0-2-.5-2-1.5v-.7C2 9 3.2 8 5.5 8ZM3.5 15h19c1.8 0 2.7.9 2.7 2.4v.4c0 .9-.6 1.2-1.7 1.2H2.5c-1.1 0-1.7-.3-1.7-1.2v-.4c0-1.5.9-2.4 2.7-2.4ZM1.8 21h22.4c1.2 0 1.8.6 1.8 1.6v.8c0 1.1-.7 1.7-1.9 1.7H1.9C.7 25.1 0 24.5 0 23.4v-.8c0-1 .6-1.6 1.8-1.6Z"/>
+        </svg>
+        <span class="brand__word">Strata</span>
+      </a>
+
+      <nav class="mw__nav" aria-label="Primary navigation">
+        <a href="#academy">Academy</a>
+        <a href="#tracks">Tracks</a>
+        <a href="#progress">Progress</a>
+        <a href="#shop">Shop</a>
+      </nav>
+
+      <button class="mw__signin" id="auth-open" type="button">Sign in</button>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation"><span></span><span></span></button>
+    </header>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="#academy">Academy</a>
+      <a href="#tracks">Tracks</a>
+      <a href="#progress">Progress</a>
+      <a href="#shop">Shop</a>
+    </nav>
+
+    <main class="mw__main" id="main-content">
+      <div class="mw__copy">
+        <p class="mw__eyebrow">An applied programming academy</p>
+        <h1 class="mw__title" id="hero-title"><span>Build</span> <span>a</span><br><span>stronger</span> <span>way</span><br><span>to</span> <span>code.</span></h1>
+        <div class="mw__status" id="hero-status"><span class="mw__status-dot" aria-hidden="true"></span><span id="status-copy">learning environment ready</span></div>
+        <p class="mw__lead">Clear mental models. Readable code. Progress you can verify. A structured path from your first instruction to building complete, dependable software.</p>
+        <div class="mw__actions">
+          <a class="pill pill--light" href="#academy">Explore the syllabus <span aria-hidden="true">↗</span></a>
+          <a class="pill pill--ghost" href="#beginner">Start with the basics</a>
+        </div>
+      </div>
+    </main>
+
+    <dl class="mw__figures" aria-label="Academy figures">
+      <div><dt>Structured levels</dt><dd>150</dd></div>
+      <div><dt>Learning chapters</dt><dd>15</dd></div>
+      <div><dt>Language tracks</dt><dd>04</dd></div>
+      <div><dt>Starter lessons</dt><dd>12</dd></div>
+    </dl>
+    <div class="mw__scroll-note" aria-hidden="true">Scroll to explore <span>↓</span></div>
+  </section>
+
+  <div class="site-shell">
+    <section class="manifesto section-wrap" aria-labelledby="manifesto-title">
+      <div class="section-kicker"><span>01 / The method</span><span>Learn by making ideas testable</span></div>
+      <div class="manifesto__grid">
+        <h2 class="display-heading" id="manifesto-title" data-parallax="0.045">Depth before speed.</h2>
+        <div class="manifesto__body">
+          <p>Strata treats programming as a craft of careful thinking. Each lesson introduces one mental model, gives you a place to try it, and asks you to verify what changed.</p>
+          <div class="method-steps">
+            <div><span>01</span><strong>Understand</strong><p>Build a simple explanation before reaching for syntax.</p></div>
+            <div><span>02</span><strong>Practice</strong><p>Change a small example and predict what should happen.</p></div>
+            <div><span>03</span><strong>Verify</strong><p>Run, inspect, explain, and save the result.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap tracks-section" id="tracks" aria-labelledby="tracks-title">
+      <div class="section-kicker"><span>02 / Choose a language</span><span>One learning method · four paths</span></div>
+      <div class="section-heading-row">
+        <div><p class="micro-label">Your working language</p><h2 class="display-heading" id="tracks-title" data-parallax="0.045">Choose your track.</h2></div>
+        <p class="section-aside">The core syllabus stays consistent. Examples and exercises adapt to the language you select.</p>
+      </div>
+      <div class="track-grid" id="track-grid">
+        <article class="track-card"><span class="track-mark">Py</span><h3>Python</h3><p>Readable syntax, automation, and data.</p><button class="text-action" type="button" data-track="python">Choose Python <span>↗</span></button></article>
+        <article class="track-card"><span class="track-mark">Js</span><h3>JavaScript</h3><p>The web, interaction, and asynchronous code.</p><button class="text-action" type="button" data-track="javascript">Choose JavaScript <span>↗</span></button></article>
+        <article class="track-card"><span class="track-mark">Rs</span><h3>Rust</h3><p>Ownership, systems, and reliable programs.</p><button class="text-action" type="button" data-track="rust">Choose Rust <span>↗</span></button></article>
+        <article class="track-card"><span class="track-mark">Sq</span><h3>SQL</h3><p>Relational thinking, queries, and data shape.</p><button class="text-action" type="button" data-track="sql">Choose SQL <span>↗</span></button></article>
+      </div>
+      <p class="inline-confirm" id="track-confirm" role="status" aria-live="polite">Current track: JavaScript</p>
+    </section>
+
+    <section class="beginner-section section-wrap" id="beginner" aria-labelledby="beginner-title">
+      <div class="beginner-panel">
+        <div class="beginner-panel__copy">
+          <div class="section-kicker section-kicker--inside"><span>03 / First principles</span><span>12 guided lessons</span></div>
+          <p class="micro-label">No experience required</p>
+          <h2 class="display-heading" id="beginner-title" data-parallax="0.045">Start with one clear idea.</h2>
+          <p>Learn what code does, how values move, why programs make decisions, and how to read an error without guessing. Each step is short, practical, and connected to the next.</p>
+          <button class="pill pill--light" id="beginner-start" type="button">Open the beginner track <span aria-hidden="true">↗</span></button>
+        </div>
+        <div class="beginner-index" aria-label="Beginner track outline">
+          <div><span>01</span><strong>Instructions</strong><small>What code is</small></div>
+          <div><span>02</span><strong>Values</strong><small>Data and names</small></div>
+          <div><span>03</span><strong>Flow</strong><small>Decisions and loops</small></div>
+          <div><span>04</span><strong>Composition</strong><small>Functions and lists</small></div>
+          <div><span>05</span><strong>Verification</strong><small>Errors and tracing</small></div>
+        </div>
+      </div>
+      <div class="beginner-workspace" id="beginner-workspace" hidden>
+        <div class="workspace-heading"><div><span class="micro-label">Beginner track / <span id="beginner-count">01 of 12</span></span><h3 id="beginner-lesson-title">What code is</h3></div><button class="icon-button" id="beginner-close" type="button" aria-label="Close beginner lesson">×</button></div>
+        <p class="lesson-idea" id="beginner-idea"></p>
+        <div class="beginner-task"><span class="micro-label">Try it yourself</span><p id="beginner-task"></p></div>
+        <div class="beginner-example">
+          <div class="beginner-example-head"><span class="micro-label">Editable example</span><button class="copy-button" id="beginner-copy" type="button">Copy example</button></div>
+          <textarea id="beginner-editor" rows="6" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Beginner practice code"></textarea>
+          <div class="beginner-run-row"><button class="pill pill--light pill--small" id="beginner-run" type="button">Run example <span>▶</span></button><span id="beginner-run-state">Local preview</span></div>
+          <div class="beginner-output"><span class="micro-label">Output</span><pre id="beginner-output" aria-live="polite">Run the example to inspect its output.</pre></div>
+          <p class="runner-note">JavaScript runs in a short-lived browser Worker. Python, Rust, and SQL use the documented teaching-preview subset.</p>
+        </div>
+        <div class="lesson-check" id="beginner-check"></div>
+        <div class="workspace-footer"><button class="pill pill--ghost" id="beginner-hint" type="button">Show a hint</button><button class="pill pill--light" id="beginner-complete" type="button" disabled>Complete lesson <span>↗</span></button></div>
+        <p class="feedback-line" id="beginner-feedback" role="status"></p>
+      </div>
+    </section>
+
+    <section class="section-wrap academy-section" id="academy" aria-labelledby="academy-title">
+      <div class="section-kicker"><span>04 / The academy</span><span>150 levels · 15 chapters</span></div>
+      <div class="section-heading-row academy-heading">
+        <div><p class="micro-label">A deliberate progression</p><h2 class="display-heading" id="academy-title" data-parallax="0.045">The complete syllabus.</h2></div>
+        <div class="academy-progress-summary"><span class="summary-number" id="academy-completed">0 / 150</span><span>levels completed</span><div class="mini-track"><span id="academy-progress-bar"></span></div></div>
+      </div>
+      <div class="academy-toolbar">
+        <label class="search-field"><span class="sr-only">Search lessons</span><span aria-hidden="true">⌕</span><input id="lesson-search" type="search" placeholder="Find a concept or level…" autocomplete="off"></label>
+        <label class="filter-field"><span class="sr-only">Filter chapter</span><select id="chapter-filter"><option value="all">All chapters</option></select></label>
+        <span class="toolbar-note" id="syllabus-count">150 lessons</span>
+      </div>
+      <div class="chapter-list" id="chapter-list"></div>
+      <div class="atlas-panel" id="atlas-panel" hidden>
+        <div class="atlas-heading"><div><span class="micro-label">Chapter atlas</span><strong>See how the ideas connect.</strong></div><span class="atlas-caption">A guided dependency map</span></div>
+        <div class="atlas-grid" id="atlas-grid"></div>
+      </div>
+      <div class="lesson-workspace" id="lesson-workspace" hidden>
+        <div class="workspace-heading"><div><span class="micro-label" id="lesson-meta">Chapter 01 / Level 001</span><h3 id="lesson-title">The shape of a problem</h3></div><div class="workspace-tools"><button class="focus-toggle" id="quiet-toggle" type="button" hidden aria-pressed="false">Focus mode</button><button class="icon-button" id="lesson-close" type="button" aria-label="Close lesson">×</button></div></div>
+        <div class="lesson-layout">
+          <div class="lesson-brief">
+            <p class="lesson-idea" id="lesson-objective"></p>
+            <div class="concept-box"><span class="micro-label">Mental model</span><p id="lesson-focus"></p></div>
+            <div class="hint-box" id="lesson-hint-box" hidden><span class="micro-label">A useful hint</span><p id="lesson-hint"></p></div>
+            <button class="text-action" id="lesson-show-hint" type="button">Reveal a hint <span>↗</span></button>
+            <div class="lesson-challenge"><span class="micro-label">Applied challenge</span><p id="lesson-challenge"></p></div>
+          </div>
+          <div class="editor-column">
+            <div class="editor-topline"><span>Practice editor</span><label for="editor-language">Language</label><select id="editor-language"><option value="python">Python</option><option value="javascript">JavaScript</option><option value="rust">Rust</option><option value="sql">SQL</option></select></div>
+            <div class="editor-frame"><div class="editor-gutter" id="editor-gutter" aria-hidden="true">1</div><textarea id="code-editor" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="Practice code editor"></textarea></div>
+            <div class="editor-actions"><button class="pill pill--light pill--small" id="run-code" type="button">Run preview <span>▶</span></button><button class="copy-button" id="reset-code" type="button">Reset example</button><span class="runner-label" id="runner-label">Local sandbox</span></div>
+            <div class="output-panel"><div class="output-heading"><span>Output</span><span id="run-state">Waiting for a run</span></div><pre id="code-output" aria-live="polite">Your output will appear here.</pre></div>
+            <div class="runner-note" id="runner-note">JavaScript runs in an isolated browser worker. Python, Rust, and SQL use a small teaching preview for supported examples, not a full language compiler.</div>
+          </div>
+        </div>
+        <div class="lesson-check" id="lesson-check"></div>
+        <div class="trace-box" id="trace-box" hidden><span class="micro-label">Trace cards</span><div id="trace-steps"></div></div>
+        <div class="workspace-footer"><span class="completion-rule" id="completion-rule">Pass the concept check to complete this level.</span><button class="pill pill--light" id="complete-level" type="button" disabled>Mark level complete <span>↗</span></button></div>
+        <p class="feedback-line" id="lesson-feedback" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="section-wrap progress-section" id="progress" aria-labelledby="progress-title">
+      <div class="section-kicker"><span>05 / Your record</span><span>Saved as you learn</span></div>
+      <div class="section-heading-row"><div><p class="micro-label">A clear view of your practice</p><h2 class="display-heading" id="progress-title" data-parallax="0.045">Progress with proof.</h2></div><p class="section-aside">Your progress, lesson history, and Strata Coins stay available on this device. Sign in and connect Supabase to sync them across devices.</p></div>
+      <div class="progress-grid">
+        <article class="progress-card progress-card--wide"><span class="micro-label">Academy completion</span><div class="progress-bigline"><strong id="progress-percent">0%</strong><span id="progress-fraction">0 of 150 levels</span></div><div class="large-track"><span id="progress-bar"></span></div><div class="progress-footer"><span id="progress-chapters">0 chapters started</span><span id="progress-language">JavaScript track</span></div></article>
+        <article class="progress-card"><span class="micro-label">Strata Coins</span><div class="coin-line"><strong id="coin-balance">0</strong><span class="coin-glyph">◈</span></div><p>Earned through completed lessons and challenges. Balance is capped at 5,000.</p><a class="text-action" href="#shop">Visit the shop <span>↗</span></a></article>
+        <article class="progress-card"><span class="micro-label">Practice rhythm</span><div class="progress-bigline"><strong id="streak-count">0</strong><span>day streak</span></div><p id="streak-copy">Your first completed lesson starts your practice record.</p><div class="week-dots" id="week-dots" aria-label="Practice activity"></div></article>
+      </div>
+      <div class="achievement-row"><div><span class="micro-label">Milestones</span><h3>Small steps, visible work.</h3></div><div class="achievement-list" id="achievement-list"><span class="achievement">First lesson awaits</span><span class="achievement">Five-level rhythm</span><span class="achievement">Chapter complete</span></div></div>
+      <div class="recall-panel" id="recall-panel" hidden>
+        <div class="recall-heading"><div><span class="micro-label">Recall deck</span><h3>Revisit what you have learned.</h3></div><span id="recall-count">0 concepts ready</span></div>
+        <div class="recall-grid" id="recall-grid"></div>
+      </div>
+    </section>
+
+    <section class="section-wrap shop-section" id="shop" aria-labelledby="shop-title">
+      <div class="section-kicker"><span>06 / The workshop</span><span>Tools for better practice</span></div>
+      <div class="section-heading-row"><div><p class="micro-label">Use what you earn</p><h2 class="display-heading" id="shop-title" data-parallax="0.045">The learning shop.</h2></div><div class="shop-balance"><span>Available balance</span><strong id="shop-balance">0 ◈</strong></div></div>
+      <p class="shop-intro">Strata Coins unlock practical learning tools. Every item changes how you study; none changes the core syllabus.</p>
+      <div class="shop-grid" id="shop-grid"></div>
+    </section>
+
+    <section class="section-wrap journal-section" id="journal" aria-labelledby="journal-title">
+      <div class="section-kicker"><span>07 / Field notes</span><span>Keep the useful explanation</span></div>
+      <div class="section-heading-row"><div><p class="micro-label">Your concept journal</p><h2 class="display-heading" id="journal-title" data-parallax="0.045">Write what you know.</h2></div><p class="section-aside" id="journal-lock-note">Unlock Field notes in the shop to save and revisit your own explanations.</p></div>
+      <div class="journal-workspace" id="journal-workspace">
+        <label for="journal-input" class="micro-label">A concept worth remembering</label>
+        <textarea id="journal-input" rows="3" placeholder="Explain an idea in your own words…" disabled></textarea>
+        <div class="journal-actions"><span id="journal-status">Field notes is locked.</span><button class="pill pill--light pill--small" id="save-note" type="button" disabled>Save note <span>↗</span></button></div>
+        <div class="journal-list" id="journal-list"></div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <a class="brand" href="#home" aria-label="Strata home"><svg class="brand__mark" viewBox="0 0 26 26" aria-hidden="true"><path fill="currentColor" d="M8 1.2h10c2.2 0 3.5 1.2 3.5 2.8v.5c0 1-.7 1.5-2 1.5h-13c-1.3 0-2-.5-2-1.5V4c0-1.6 1.3-2.8 3.5-2.8ZM5.5 8h15c2.3 0 3.5 1 3.5 2.8v.7c0 1-.7 1.5-2 1.5H4c-1.3 0-2-.5-2-1.5v-.7C2 9 3.2 8 5.5 8ZM3.5 15h19c1.8 0 2.7.9 2.7 2.4v.4c0 .9-.6 1.2-1.7 1.2H2.5c-1.1 0-1.7-.3-1.7-1.2v-.4c0-1.5.9-2.4 2.7-2.4ZM1.8 21h22.4c1.2 0 1.8.6 1.8 1.6v.8c0 1.1-.7 1.7-1.9 1.7H1.9C.7 25.1 0 24.5 0 23.4v-.8c0-1 .6-1.6 1.8-1.6Z"/></svg><span class="brand__word">Strata</span></a>
+      <p>Clear thinking, written in code.</p>
+      <div><a href="#academy">Syllabus</a><a href="#tracks">Tracks</a><a href="#home">Back to top ↑</a></div>
+      <small>© <span id="footer-year">2026</span> Strata Academy</small>
+    </footer>
+  </div>
+
+  <button class="guide-launcher" id="guide-launcher" type="button" aria-expanded="false" aria-controls="guide-panel"><span class="guide-orbit" aria-hidden="true">◌</span><span>Strata Guide</span><span class="guide-available">Available</span></button>
+  <aside class="guide-panel" id="guide-panel" aria-label="Strata Guide" hidden>
+    <div class="guide-header"><div><span class="micro-label">Your learning companion</span><h2>Strata Guide</h2></div><button class="icon-button" id="guide-close" type="button" aria-label="Close guide">×</button></div>
+    <p class="guide-disclaimer">A built-in teaching companion for hints, debugging patterns, and clear explanations. It does not send your code to an external AI service.</p>
+    <div class="guide-context" id="guide-context">Ready to help with your current lesson.</div>
+    <div class="guide-messages" id="guide-messages" aria-live="polite"><div class="guide-message guide-message--bot">Start with the smallest example. What are you working through?</div></div>
+    <form class="guide-form" id="guide-form"><label class="sr-only" for="guide-input">Ask Strata Guide</label><textarea id="guide-input" rows="2" maxlength="1800" placeholder="Ask about a concept or error…" required></textarea><button class="pill pill--light pill--small" type="submit">Ask <span>↗</span></button></form>
+    <div class="guide-suggestions"><button type="button" data-guide-prompt="How should I trace this example?">Trace this example</button><button type="button" data-guide-prompt="How do I read a syntax error?">Read an error</button></div>
+  </aside>
+
+  <div class="modal-backdrop" id="auth-modal" hidden>
+    <section class="auth-dialog" role="dialog" aria-modal="true" aria-labelledby="auth-title">
+      <div class="auth-head"><a class="brand" href="#home"><svg class="brand__mark" viewBox="0 0 26 26" aria-hidden="true"><path fill="currentColor" d="M8 1.2h10c2.2 0 3.5 1.2 3.5 2.8v.5c0 1-.7 1.5-2 1.5h-13c-1.3 0-2-.5-2-1.5V4c0-1.6 1.3-2.8 3.5-2.8ZM5.5 8h15c2.3 0 3.5 1 3.5 2.8v.7c0 1-.7 1.5-2 1.5H4c-1.3 0-2-.5-2-1.5v-.7C2 9 3.2 8 5.5 8ZM3.5 15h19c1.8 0 2.7.9 2.7 2.4v.4c0 .9-.6 1.2-1.7 1.2H2.5c-1.1 0-1.7-.3-1.7-1.2v-.4c0-1.5.9-2.4 2.7-2.4ZM1.8 21h22.4c1.2 0 1.8.6 1.8 1.6v.8c0 1.1-.7 1.7-1.9 1.7H1.9C.7 25.1 0 24.5 0 23.4v-.8c0-1 .6-1.6 1.8-1.6Z"/></svg><span class="brand__word">Strata</span></a><button class="icon-button" id="auth-close" type="button" aria-label="Close sign in">×</button></div>
+      <p class="micro-label">Your learning record</p>
+      <h2 id="auth-title">Welcome back.</h2>
+      <p class="auth-intro">Create an account to sync your lessons, notes, and Strata Coins across devices.</p>
+      <div class="auth-tabs"><button class="auth-tab is-active" type="button" data-auth-mode="signin">Sign in</button><button class="auth-tab" type="button" data-auth-mode="signup">Create account</button></div>
+      <form id="auth-form">
+        <label class="form-label" for="auth-email">Email</label><input id="auth-email" type="email" autocomplete="email" required maxlength="254" placeholder="you@example.com">
+        <label class="form-label" for="auth-password">Password</label><input id="auth-password" type="password" autocomplete="current-password" required minlength="8" maxlength="128" placeholder="At least 8 characters">
+        <div id="auth-name-wrap" hidden><label class="form-label" for="auth-name">Display name</label><input id="auth-name" type="text" autocomplete="nickname" maxlength="40" placeholder="How should we address you?"></div>
+        <button class="pill pill--light auth-submit" id="auth-submit" type="submit">Sign in <span>↗</span></button>
+      </form>
+      <p class="auth-feedback" id="auth-feedback" role="status" aria-live="polite"></p>
+      <div class="auth-foot"><span>Preview mode works without an account.</span><button id="auth-signout" type="button" hidden>Sign out</button></div>
+    </section>
+  </div>
+
+  <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

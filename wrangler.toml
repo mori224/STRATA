@@ -1,0 +1,9 @@
+name = "strata-learning-platform"
+main = "worker/index.js"
+compatibility_date = "2026-12-22"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = ["/api/*"]
+not_found_handling = "single-page-application"
